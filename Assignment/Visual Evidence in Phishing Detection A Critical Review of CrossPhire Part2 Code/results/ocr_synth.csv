@@ -1,0 +1,6 @@
+system,cer,word_recall,line_exact,cer_dark-on-light,cer_light-on-dark,cer_low-contrast,cer_on-image,word_recall_dark-on-light,word_recall_light-on-dark,word_recall_low-contrast,word_recall_on-image,spurious_words_per_page,ms_median,ms_p95
+"Full page, Tesseract psm 3 (auto layout)",0.2605,0.7202,0.6672,0.0383,0.6185,0.2416,0.3997,0.9503,0.3483,0.7438,0.5815,0.8500,148.3997,166.1052
+"Full page, Tesseract psm 11 (sparse text)",0.2737,0.6712,0.6347,0.0245,0.7761,0.1760,0.3786,0.9624,0.1244,0.7537,0.5374,1.0000,144.1764,163.2057
+"Proposed regions, raw crop",0.0096,0.9797,0.9627,0.0098,0.0134,0.0104,0.0000,0.9826,0.9627,0.9801,1.0000,0.0667,461.7471,484.5193
+"Proposed regions, x3 bicubic, no inversion",0.0096,0.9809,0.9659,0.0093,0.0134,0.0112,0.0000,0.9852,0.9652,0.9776,1.0000,0.0667,481.6796,509.1728
+"Proposed regions, x3 bicubic + inversion",0.0096,0.9809,0.9659,0.0093,0.0134,0.0112,0.0000,0.9852,0.9652,0.9776,1.0000,0.0667,470.5199,493.8234

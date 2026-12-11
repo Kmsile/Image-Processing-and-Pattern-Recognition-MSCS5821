@@ -1,0 +1,68 @@
+{
+  "system": "Proposed regions, x3 bicubic + inversion",
+  "min_conf": 60,
+  "keywords": [
+    "account",
+    "bank",
+    "billing",
+    "card",
+    "confirm",
+    "email",
+    "expired",
+    "invoice",
+    "locked",
+    "log",
+    "login",
+    "password",
+    "payment",
+    "secure",
+    "security",
+    "sign",
+    "signin",
+    "suspended",
+    "update",
+    "username",
+    "verify",
+    "wallet"
+  ],
+  "phishing": {
+    "pages": 75,
+    "pages_html_lt50": 20,
+    "median_ocr_words": 49.0,
+    "median_ocr_words_not_in_html": 4.0,
+    "median_ocr_words_not_in_html_lowhtml": 7.0,
+    "pct_pages_keyword_only_in_screenshot": 21.333333333333336,
+    "pct_lowhtml_pages_keyword_only_in_screenshot": 35.0,
+    "median_agreement_with_html_richhtml": 0.9237472766884531,
+    "page_ocr_median_words": 33.0,
+    "page_ocr_pct_pages_keyword_only_in_screenshot": 13.333333333333334
+  },
+  "legitimate": {
+    "pages": 75,
+    "pages_html_lt50": 1,
+    "median_ocr_words": 107.0,
+    "median_ocr_words_not_in_html": 8.0,
+    "median_ocr_words_not_in_html_lowhtml": 77.0,
+    "pct_pages_keyword_only_in_screenshot": 13.333333333333334,
+    "pct_lowhtml_pages_keyword_only_in_screenshot": 100.0,
+    "median_agreement_with_html_richhtml": 0.9238026124818578,
+    "page_ocr_median_words": 96.0,
+    "page_ocr_pct_pages_keyword_only_in_screenshot": 13.333333333333334
+  },
+  "detect_ms": {
+    "p50": 337.5631999997495,
+    "p95": 366.14286999993055
+  },
+  "region_ocr_ms": {
+    "p50": 329.65655000043625,
+    "p95": 860.1125100009992
+  },
+  "page_ocr_ms": {
+    "p50": 251.51424999967276,
+    "p95": 548.3557349991315
+  },
+  "detect_plus_ocr_ms": {
+    "p50": 674.3388499999128,
+    "p95": 1205.9027250000324
+  }
+}

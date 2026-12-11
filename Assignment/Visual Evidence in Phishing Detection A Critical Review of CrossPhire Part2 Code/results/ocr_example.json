@@ -1,0 +1,84 @@
+{
+  "page": "P01000_phish",
+  "regions": [
+    {
+      "box": [
+        562,
+        196,
+        638,
+        206
+      ],
+      "polarity": "light-on-dark",
+      "designed": "UNDEFINED",
+      "no_inversion": "UNDEFINED"
+    },
+    {
+      "box": [
+        650,
+        196,
+        758,
+        206
+      ],
+      "polarity": "light-on-dark",
+      "designed": "WEBMAIL LOGIN",
+      "no_inversion": "WEBMAIL LOGIN"
+    },
+    {
+      "box": [
+        526,
+        264,
+        581,
+        274
+      ],
+      "polarity": "dark-on-light",
+      "designed": "undefined",
+      "no_inversion": "undefined"
+    },
+    {
+      "box": [
+        526,
+        309,
+        579,
+        319
+      ],
+      "polarity": "dark-on-light",
+      "designed": "Password",
+      "no_inversion": "Password"
+    },
+    {
+      "box": [
+        593,
+        345,
+        727,
+        358
+      ],
+      "polarity": "dark-on-light",
+      "designed": "Secured Login session?",
+      "no_inversion": "Secured Login session?"
+    },
+    {
+      "box": [
+        635,
+        423,
+        664,
+        435
+      ],
+      "polarity": "light-on-dark",
+      "designed": "Login",
+      "no_inversion": "Login"
+    },
+    {
+      "box": [
+        552,
+        483,
+        746,
+        496
+      ],
+      "polarity": "dark-on-light",
+      "designed": "Copyright© 2020 Privacy Policy",
+      "no_inversion": "Copyright© 2020 Privacy Policy"
+    }
+  ],
+  "full_page_psm11": "-~@) NI FINI EB IL undefined Password C1 secured Login session? er Copyright® 2020 Privacy Policy",
+  "full_page_psm3": "undefined Password C1 Secured Login session? Copyright® 2020 Privacy Policy"
+}

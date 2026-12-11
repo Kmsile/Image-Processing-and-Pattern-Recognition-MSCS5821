@@ -1,0 +1,21 @@
+{
+  "variant": "Proposed (native resolution)",
+  "phishing": {
+    "pages": 75,
+    "median_text_lines": 22.0,
+    "pct_pages_with_light_on_dark_text": 86.66666666666667,
+    "pct_share_of_lines_light_on_dark": 22.599164926931106,
+    "pct_html_le5_words_but_ge3_visible_lines": 1.3333333333333335
+  },
+  "legitimate": {
+    "pages": 75,
+    "median_text_lines": 64.0,
+    "pct_pages_with_light_on_dark_text": 93.33333333333333,
+    "pct_share_of_lines_light_on_dark": 23.881636205395996,
+    "pct_html_le5_words_but_ge3_visible_lines": 1.3333333333333335
+  },
+  "runtime_ms": {
+    "p50": 339.6271499999557,
+    "p95": 364.8500200003241
+  }
+}
